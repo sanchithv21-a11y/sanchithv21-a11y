@@ -9,8 +9,6 @@ I believe in learning by building, experimenting, making mistakes, and improving
 ### 🛠️ Currently Exploring
 
 - C Programming
-- C++ Programming
-- Java
 - Python
 - Artificial Intelligence & Machine Learning
 - Generative AI and LLMs
@@ -34,6 +32,12 @@ An AI-powered educational assistant designed to explore Mathematics, Physics, an
 **[PHISHGUARD](https://github.com/sanchithv21-a11y/PHISHGUARD)**
 
 A Python-based URL analyzer that checks for common phishing indicators.
+
+**[Intelligent Code Reviewer](https://github.com/sanchithv21-a11y/24-7-Intelligent-Code-Reviewer)**
+
+An AI-powered code review application designed to help developers identify potential coding errors, understand issues, and improve code quality.
+
+The project explores how Artificial Intelligence can assist developers by providing detailed code analysis and actionable feedback.
 
 **SYNTRA — Synthetic Neural Technology & Robotic Assistant**
 
