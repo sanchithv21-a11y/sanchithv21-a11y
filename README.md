@@ -43,7 +43,7 @@ An AI-powered educational assistant designed to explore Mathematics, Physics, an
 
 **[PHISHGUARD](https://github.com/sanchithv21-a11y/PHISHGUARD)**
 
-A Python-based URL analyzer that checks for common phishing indicators.
+A Python-based heuristic URL security analyzer for identifying potentially suspicious URL characteristics.
 
 **[Intelligent Code Reviewer](https://github.com/sanchithv21-a11y/24-7-Intelligent-Code-Reviewer)**
 
@@ -53,7 +53,7 @@ The project explores how Artificial Intelligence can assist developers by provid
 
 **SYNTRA — Synthetic Neural Technology & Robotic Assistant**
 
-An ongoing personal AI assistant project exploring intelligent interaction and voice-based assistance.
+An upcoming personal AI assistant project exploring intelligent interaction and voice-based assistance.
 
 ### 🎯 My Interests
 
@@ -77,11 +77,6 @@ Always open to learning, exploring ideas, and connecting with fellow developers!
 
 ---
 
-## 🛠️ Technologies & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,git,github,vscode&theme=dark" />
-</p>
 
 ## 📊 GitHub Statistics
 
