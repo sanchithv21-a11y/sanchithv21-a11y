@@ -6,14 +6,26 @@ I'm a Computer Science student who enjoys exploring technology, building project
 
 I believe in learning by building, experimenting, making mistakes, and improving along the way.
 
-### 🛠️ Currently Exploring
+### 🛠️ Technologies & Tools
 
-- C Programming
+**Programming Languages**
+- C
 - Python
-- Artificial Intelligence & Machine Learning
-- Generative AI and LLMs
-- AI Agents
-- Git & GitHub
+
+**Development Tools**
+- Git
+- GitHub
+- Visual Studio Code
+
+**AI & Generative AI**
+- Google AI Studio
+- Google Gemini
+- Prompt Engineering
+- Generative AI & LLMs
+
+**Cloud & Deployment**
+- Google Cloud
+- Cloud Run
 
 ### 🚀 What I'm Up To
 
